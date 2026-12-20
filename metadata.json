@@ -1,0 +1,6 @@
+{
+  "name": "SecGuard",
+  "description": "Ứng dụng bảo vệ điện thoại toàn diện khỏi lừa đảo, mã độc, link độc hại, cuộc gọi rác và tích hợp trợ lý AI Gemini 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
